@@ -1,0 +1,78 @@
+﻿# ASC.DataAccess\Respository.cs
+System.Collections.Hashtable
+
+# ASC.DataAccess\UnitOfWork.cs
+System.Collections.Hashtable
+
+# ASC.DataAccess\Interfaces\IUnitOfWork.cs
+System.Collections.Hashtable
+
+# ASC.Model\BaseTypes\BaseEntity.cs
+System.Collections.Hashtable
+
+# ASC.Model\Models\MasterDataKey.cs
+System.Collections.Hashtable
+
+# ASC.Model\Models\MasterDataValue.cs
+System.Collections.Hashtable
+
+# ASC.Model\Models\ServiceRequest.cs
+System.Collections.Hashtable
+
+# ASC.Tests\FakeSession.cs
+System.Collections.Hashtable
+
+# ASC.Tests\HomeControllerTests.cs
+System.Collections.Hashtable
+
+# ASC.Utilities\SessionExtensions.cs
+System.Collections.Hashtable
+
+# ASC.Web\DependencyInjection.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\ForgotPassword.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\ForgotPasswordConfirmation.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\InitiateResetPassword.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\Login.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\Logout.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\ResetPassword.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\ResetPasswordConfirmation.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\Identity\Pages\Account\ResetPasswordEmailConfirmation.cshtml.cs
+System.Collections.Hashtable
+
+# ASC.Web\Areas\ServiceRequests\Controllers\DashboardController.cs
+System.Collections.Hashtable
+
+# ASC.Web\Controllers\HomeController.cs
+System.Collections.Hashtable
+
+# ASC.Web\Data\ApplicationDbContext.cs
+System.Collections.Hashtable
+
+# ASC.Web\Data\NavigationCacheOperations.cs
+System.Collections.Hashtable
+
+# ASC.Web\Extensions\ClaimsPrincipalExtensions.cs
+System.Collections.Hashtable
+
+# ASC.Web\Services\AuthMessageSender.cs
+System.Collections.Hashtable
+
+# ASC.Web\ViewComponents\LeftNavigationViewComponent.cs
+System.Collections.Hashtable
+
